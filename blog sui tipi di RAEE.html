@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guida ai RAEE - Gestione Rifiuti Elettronici</title>
+    <style>
+        /* CSS Integrato */
+        :root {
+            --primary: #2d6a4f;
+            --secondary: #40916c;
+            --accent: #d8f3dc;
+            --dark: #1b4332;
+            --light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--light);
+            color: #333;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background: var(--dark);
+            padding: 0.5rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        /* Griglia Categorie */
+        .raee-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--secondary);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--dark);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 600px) {
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mondo RAEE</h1>
+        <p>Guida ai Rifiuti di Apparecchiature Elettriche ed Elettroniche</p>
+    </header>
+
+    <nav>
+        <a href="#categorie">Categorie</a>
+        <a href="#perche">Perché Riciclare</a>
+        <a href="#dove">Dove Smaltire</a>
+    </nav>
+
+    <div class="container">
+        
+        <section class="intro">
+            <h2>Cosa sono i RAEE?</h2>
+            <p>I RAEE sono tutti i dispositivi che funzionano con corrente elettrica o batterie che hanno smesso di funzionare o sono obsoleti. Non devono essere gettati nell'indifferenziata perché contengono sostanze inquinanti ma anche materiali preziosi recuperabili.</p>
+        </section>
+
+        <section id="categorie">
+            <h2 style="text-align: center;">I 5 Raggruppamenti</h2>
+            <div class="raee-grid">
+                <!-- R1 -->
+                <div class="card">
+                    <span class="badge">R1</span>
+                    <h3>Apparecchi Refrigeranti</h3>
+                    <p>Frigoriferi, congelatori, condizionatori d'aria e tutti i dispositivi che utilizzano fluidi refrigeranti per il controllo della temperatura.</p>
+                </div>
+
+                <!-- R2 -->
+                <div class="card">
+                    <span class="badge">R2</span>
+                    <h3>Grandi Bianchi</h3>
+                    <p>Lavatrici, lavasciuga, lavastoviglie, forni a microonde e grandi elettrodomestici per la cottura o il lavaggio.</p>
+                </div>
+
+                <!-- R3 -->
+                <div class="card">
+                    <span class="badge">R3</span>
+                    <h3>TV e Monitor</h3>
+                    <p>Televisori a tubo catodico, schermi piatti (LCD, LED, Plasma) e monitor per computer.</p>
+                </div>
+
+                <!-- R4 -->
+                <div class="card">
+                    <span class="badge">R4</span>
+                    <h3>Piccoli Elettrodomestici</h3>
+                    <p>Smartphone, laptop, aspirapolvere, tostapane, giocattoli elettrici e strumenti informatici di piccole dimensioni.</p>
+                </div>
+
+                <!-- R5 -->
+                <div class="card">
+                    <span class="badge">R5</span>
+                    <h3>Sorgenti Luminose</h3>
+                    <p>Lampade a basso consumo, tubi fluorescenti (neon), LED. Nota: le vecchie lampadine a incandescenza NON sono RAEE.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="perche" style="margin-top: 4rem;">
+            <h2>Perché è importante il riciclo?</h2>
+            <p>Il corretto smaltimento permette di recuperare fino al <strong>95% dei materiali</strong> di cui è composto un dispositivo, come rame, ferro, plastica e metalli rari. Inoltre, evita che sostanze come il mercurio o il piombo finiscano nel terreno o nelle falde acquifere.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Sito Informativo RAEE - Proteggiamo l'Ambiente</p>
+    </footer>
+
+</body>
+</html>
